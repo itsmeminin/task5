@@ -1,1 +1,1 @@
-This is my 5th task. Laundry Services hero section
+This is my 7th task. CSS Responsive Issues: Media Queies, Variables
